@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
-	"bs-permissionmanager-btn-save-label": "ಉಳಿಸಿ"
+	"bs-permissionmanager-btn-save-label": "ಉಳಿಸಿ",
+	"bs-permissionmanager-group-all": "ಎಲ್ಲಾ"
 }
