@@ -3,7 +3,8 @@
 		"authors": [
 			"Eitvys200",
 			"Nokeoo",
-			"Zygimantus"
+			"Zygimantus",
+			"Hugo.arg"
 		]
 	},
 	"bs-permissionmanager-desc": "Administracijos sąsaja vartotojų teisių redagavimui",
@@ -45,5 +46,7 @@
 	"bs-permissionmanager-preset-public-label": "Viešas viki",
 	"bs-permissionmanager-preset-save-error": "Konfigūracijos išsaugoti negalima! Pakeitimai netaikomi!",
 	"bs-permissionmanager-preset-save-success": "Konfigūracija išsaugota!",
-	"bs-permissionmanager-namespace-picker": "Vardų sritys"
+	"bs-permissionmanager-namespace-picker": "Vardų sritys",
+	"bs-permissionmanager-group-manager-heading": "Grupės",
+	"bs-permissionmanager-group-header-groups": "Grupės"
 }
